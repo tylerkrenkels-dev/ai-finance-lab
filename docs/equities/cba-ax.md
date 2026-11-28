@@ -1,23 +1,23 @@
 ---
 title: "Commonwealth Bank of Australia (CBA.AX) — Equity Snapshot"
-date: 2026-11-20
-description: "Commonwealth Bank trades at a premium valuation with solid profitability metrics"
+date: 2026-11-27
+description: "Commonwealth Bank trades at a modest premium with solid profitability metrics"
 ticker: "CBA.AX"
 currency: "AUD"
 ---
 
-# Commonwealth Bank trades at a premium valuation with solid profitability metrics
+# Commonwealth Bank trades at a modest premium with solid profitability metrics
 
-Commonwealth Bank of Australia is valued at AUD 284.13 billion with a trailing P/E of 26.06x and forward P/E of 25.11x, reflecting a relatively elevated valuation multiple for the financial services sector. The bank demonstrates strong profitability, with an operating margin of 55.85%, a profit margin of 37.0%, and a return on equity of 13.86%, indicating efficient capital deployment and solid earnings generation despite the premium price-to-earnings multiple.
+Commonwealth Bank of Australia is valued at AUD 283.07 billion with a trailing P/E of 25.96x and forward P/E of 25.02x, suggesting modest valuation relative to near-term earnings expectations. The bank demonstrates strong operational efficiency, with an operating margin of 55.85% and profit margin of 37.0%, reflecting the high-margin nature of financial services. Return on equity stands at 13.86%, indicating reasonable capital productivity for a large-cap financial institution.
 
 ## Snapshot
 
 - **Company:** Commonwealth Bank of Australia
 - **Ticker:** CBA.AX
 - **Sector:** Financial Services
-- **Price:** AUD 169.92
-- **Market capitalization:** AUD 284.13 billion
-- **As of:** 2026-11-20
+- **Price:** AUD 169.29
+- **Market capitalization:** AUD 283.07 billion
+- **As of:** 2026-11-27
 
 ## Data Warnings
 
@@ -28,8 +28,8 @@ Commonwealth Bank of Australia is valued at AUD 284.13 billion with a trailing P
 
 | Multiple | Value |
 | --- | --- |
-| Trailing P/E | 26.06x |
-| Forward P/E | 25.11x |
+| Trailing P/E | 25.96x |
+| Forward P/E | 25.02x |
 | EV / EBITDA | — |
 
 ## Profitability
