@@ -1,6 +1,6 @@
 ---
 title: "JPMorgan Chase & Co. (JPM) — Equity Snapshot"
-date: 2026-11-20
+date: 2026-11-27
 description: "JPMorgan Chase trades at a modest valuation multiple with robust profitability metrics"
 ticker: "JPM"
 currency: "USD"
@@ -8,16 +8,16 @@ currency: "USD"
 
 # JPMorgan Chase trades at a modest valuation multiple with robust profitability metrics
 
-JPMorgan Chase & Co. is valued at USD 824.65 billion with a trailing P/E of 13.03x and a forward P/E of 12.14x, suggesting a relatively compressed valuation relative to near-term earnings expectations. The company demonstrates strong operational efficiency, with an operating margin of 44.79% and a profit margin of 34.59%, underscoring the earnings power of its diversified financial services platform. Return on equity stands at 18.01%, reflecting solid capital deployment and shareholder value generation. The forward multiple trading below the trailing multiple indicates market expectations for earnings growth in the period ahead.
+JPMorgan Chase & Co. is valued at USD 857.66 billion with a trailing P/E of 13.29x and forward P/E of 12.63x, suggesting a relatively compressed valuation for a financial services leader. The company demonstrates strong profitability across multiple measures: an operating margin of 44.79%, a profit margin of 34.59%, and a return on equity of 18.01%, reflecting efficient capital deployment and earnings generation. The forward multiple trading below the trailing multiple indicates market expectations for continued earnings growth.
 
 ## Snapshot
 
 - **Company:** JPMorgan Chase & Co.
 - **Ticker:** JPM
 - **Sector:** Financial Services
-- **Price:** USD 310.53
-- **Market capitalization:** USD 824.65 billion
-- **As of:** 2026-11-20
+- **Price:** USD 322.96
+- **Market capitalization:** USD 857.66 billion
+- **As of:** 2026-11-27
 
 ## Data Warnings
 
@@ -28,8 +28,8 @@ JPMorgan Chase & Co. is valued at USD 824.65 billion with a trailing P/E of 13.0
 
 | Multiple | Value |
 | --- | --- |
-| Trailing P/E | 13.03x |
-| Forward P/E | 12.14x |
+| Trailing P/E | 13.29x |
+| Forward P/E | 12.63x |
 | EV / EBITDA | — |
 
 ## Profitability
