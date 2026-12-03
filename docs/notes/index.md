@@ -4,6 +4,7 @@ The Macro Research Digest publishes here every weekday morning once Phase 1
 is live. Each note is dated and permanent.
 
 <!-- notes:start -->
+- [2026-12-03 — US Rates Rise Sharply While Gold Surges; Australian Data Lags](2026-12-03.md)
 - [2026-12-01 — US Rates Rise on Short End While Australian Bonds Stabilize; Commodity Strength Supports Risk Assets](2026-12-01.md)
 - [2026-11-30 — Treasuries Soften While Commodities Rally; Australian Equities Gain on Week](2026-11-30.md)
 - [2026-11-27 — US Yields Retreat While Commodities Rally; Australian Rates Held Steady](2026-11-27.md)
