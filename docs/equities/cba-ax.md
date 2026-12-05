@@ -1,23 +1,23 @@
 ---
 title: "Commonwealth Bank of Australia (CBA.AX) — Equity Snapshot"
-date: 2026-11-27
-description: "Commonwealth Bank trades at a modest premium with solid profitability metrics"
+date: 2026-12-04
+description: "Commonwealth Bank trades at elevated multiples with solid profitability metrics"
 ticker: "CBA.AX"
 currency: "AUD"
 ---
 
-# Commonwealth Bank trades at a modest premium with solid profitability metrics
+# Commonwealth Bank trades at elevated multiples with solid profitability metrics
 
-Commonwealth Bank of Australia is valued at AUD 283.07 billion with a trailing P/E of 25.96x and forward P/E of 25.02x, suggesting modest valuation relative to near-term earnings expectations. The bank demonstrates strong operational efficiency, with an operating margin of 55.85% and profit margin of 37.0%, reflecting the high-margin nature of financial services. Return on equity stands at 13.86%, indicating reasonable capital productivity for a large-cap financial institution.
+Commonwealth Bank of Australia, with a market capitalization of AUD 295.53 billion, is priced at a trailing P/E of 26.82x and forward P/E of 26.14x, reflecting a premium valuation relative to historical norms for the banking sector. The bank demonstrates robust profitability, with an operating margin of 55.85%, a profit margin of 37.0%, and a return on equity of 13.86%, underscoring the strength of its earnings generation and capital efficiency despite the elevated multiple at which the market values its future earnings.
 
 ## Snapshot
 
 - **Company:** Commonwealth Bank of Australia
 - **Ticker:** CBA.AX
 - **Sector:** Financial Services
-- **Price:** AUD 169.29
-- **Market capitalization:** AUD 283.07 billion
-- **As of:** 2026-11-27
+- **Price:** AUD 176.74
+- **Market capitalization:** AUD 295.53 billion
+- **As of:** 2026-12-04
 
 ## Data Warnings
 
@@ -28,8 +28,8 @@ Commonwealth Bank of Australia is valued at AUD 283.07 billion with a trailing P
 
 | Multiple | Value |
 | --- | --- |
-| Trailing P/E | 25.96x |
-| Forward P/E | 25.02x |
+| Trailing P/E | 26.82x |
+| Forward P/E | 26.14x |
 | EV / EBITDA | — |
 
 ## Profitability

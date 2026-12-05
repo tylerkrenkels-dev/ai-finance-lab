@@ -1,23 +1,23 @@
 ---
 title: "BHP Group Limited (BHP.AX) — Equity Snapshot"
-date: 2026-11-27
-description: "BHP trades at a meaningful discount to forward earnings with robust profitability metrics"
+date: 2026-12-04
+description: "BHP trades at a modest valuation premium with robust profitability metrics"
 ticker: "BHP.AX"
 currency: "AUD"
 ---
 
-# BHP trades at a meaningful discount to forward earnings with robust profitability metrics
+# BHP trades at a modest valuation premium with robust profitability metrics
 
-BHP Group Limited, valued at AUD 279.87 billion, trades at a trailing P/E of 19.32x with a forward P/E of 14.99x, suggesting the market is pricing in earnings growth ahead. The company demonstrates strong operational performance, with a gross margin of 85.92%, an operating margin of 42.1%, and a profit margin of 16.73%, underpinned by a return on equity of 24.0%. This combination of reasonable forward valuation and solid profitability indicates a company generating substantial returns on shareholder capital while trading at a discount to its trailing multiple.
+BHP Group Limited, valued at AUD 290.19 billion, trades at a trailing P/E of 20.03x with a forward P/E of 15.61x, suggesting market expectations for earnings growth ahead. The company demonstrates strong operational performance, with a gross margin of 85.92%, operating margin of 42.1%, and profit margin of 16.73%, underpinned by a return on equity of 24.0%. These profitability metrics reflect efficient cost management and capital deployment typical of a major diversified resources operator, positioning the stock as a relatively fairly valued holding within the Basic Materials sector.
 
 ## Snapshot
 
 - **Company:** BHP Group Limited
 - **Ticker:** BHP.AX
 - **Sector:** Basic Materials
-- **Price:** AUD 55.06
-- **Market capitalization:** AUD 279.87 billion
-- **As of:** 2026-11-27
+- **Price:** AUD 57.09
+- **Market capitalization:** AUD 290.19 billion
+- **As of:** 2026-12-04
 
 ## Data Warnings
 
@@ -27,8 +27,8 @@ BHP Group Limited, valued at AUD 279.87 billion, trades at a trailing P/E of 19.
 
 | Multiple | Value |
 | --- | --- |
-| Trailing P/E | 19.32x |
-| Forward P/E | 14.99x |
+| Trailing P/E | 20.03x |
+| Forward P/E | 15.61x |
 | EV / EBITDA | — |
 
 ## Profitability
