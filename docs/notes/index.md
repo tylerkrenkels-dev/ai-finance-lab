@@ -4,6 +4,7 @@ The Macro Research Digest publishes here every weekday morning once Phase 1
 is live. Each note is dated and permanent.
 
 <!-- notes:start -->
+- [2026-12-11 — Treasury Yields Retreat Amid Broad Risk-Off; Commodity Volatility Persists](2026-12-11.md)
 - [2026-12-10 — Oil Surges While Rates Stabilize; Australian Data Lags](2026-12-10.md)
 - [2026-12-09 — US Rates Stable While Commodity Strength Lifts Metals; Australian Data Lags](2026-12-09.md)
 - [2026-12-08 — US Rates Ease While Commodities Rally; Australian Data Lags](2026-12-08.md)
