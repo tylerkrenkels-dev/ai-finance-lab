@@ -1,6 +1,6 @@
 ---
 title: "JPMorgan Chase & Co. (JPM) — Equity Snapshot"
-date: 2026-12-11
+date: 2026-12-18
 description: "JPMorgan Chase trades at a modest valuation multiple with robust profitability metrics"
 ticker: "JPM"
 currency: "USD"
@@ -8,16 +8,16 @@ currency: "USD"
 
 # JPMorgan Chase trades at a modest valuation multiple with robust profitability metrics
 
-JPMorgan Chase & Co. is valued at USD 804.38 billion with a trailing P/E of 12.71x and forward P/E of 11.8x, suggesting a relatively compressed valuation for a financial services leader. The company demonstrates strong profitability across multiple measures: an operating margin of 44.79%, a profit margin of 34.59%, and a return on equity of 18.01%, reflecting efficient capital deployment and earnings generation. The forward multiple trading below the trailing multiple indicates market expectations for continued earnings growth.
+JPMorgan Chase & Co. is valued at USD 807.92 billion with a trailing price-to-earnings ratio of 12.62x and a forward P/E of 11.87x, suggesting a relatively compressed valuation for a financial services leader. The company demonstrates strong profitability across multiple measures: an operating margin of 44.79%, a profit margin of 34.59%, and a return on equity of 18.01%, reflecting efficient capital deployment and solid earnings generation relative to shareholder capital.
 
 ## Snapshot
 
 - **Company:** JPMorgan Chase & Co.
 - **Ticker:** JPM
 - **Sector:** Financial Services
-- **Price:** USD 302.90
-- **Market capitalization:** USD 804.38 billion
-- **As of:** 2026-12-11
+- **Price:** USD 304.23
+- **Market capitalization:** USD 807.92 billion
+- **As of:** 2026-12-18
 
 ## Data Warnings
 
@@ -28,8 +28,8 @@ JPMorgan Chase & Co. is valued at USD 804.38 billion with a trailing P/E of 12.7
 
 | Multiple | Value |
 | --- | --- |
-| Trailing P/E | 12.71x |
-| Forward P/E | 11.80x |
+| Trailing P/E | 12.62x |
+| Forward P/E | 11.87x |
 | EV / EBITDA | — |
 
 ## Profitability
