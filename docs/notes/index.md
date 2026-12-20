@@ -4,6 +4,7 @@ The Macro Research Digest publishes here every weekday morning once Phase 1
 is live. Each note is dated and permanent.
 
 <!-- notes:start -->
+- [2026-12-20 — US Rates Rise Sharply While Australian Yields Compress; Commodity Weakness Persists](2026-12-20.md)
 - [2026-12-17 — Treasuries Rally on Softer Rate Outlook; Commodities Mixed as Oil Retreats and Gold Declines](2026-12-17.md)
 - [2026-12-16 — Yields Fall Across Developed Markets as Equities Retreat; Gold Pressured Amid Broad Risk-Off](2026-12-16.md)
 - [2026-12-14 — Fed Funds Rate Surges 25bp While Treasury Curve Flattens; Gold Retreats Amid Mixed Commodity Action](2026-12-14.md)
