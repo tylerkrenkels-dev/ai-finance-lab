@@ -4,6 +4,7 @@ The Macro Research Digest publishes here every weekday morning once Phase 1
 is live. Each note is dated and permanent.
 
 <!-- notes:start -->
+- [2026-12-25 — US Rates Steady as Oil Surges; Australian Data Stale Amid Holiday Period](2026-12-25.md)
 - [2026-12-24 — Oil Rallies and Equities Gain as Rates Hold Steady; Australian Data Lags](2026-12-24.md)
 - [2026-12-23 — US Rates Rise Across the Curve as ASX 200 Gains; Multiple Data Series Stale](2026-12-23.md)
 - [2026-12-22 — US Rates Steady as Curve Flattens; Gold Retreats While Copper Gains; ASX 200 Advances](2026-12-22.md)
