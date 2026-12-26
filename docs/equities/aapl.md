@@ -1,6 +1,6 @@
 ---
 title: "Apple Inc. (AAPL) — Equity Snapshot"
-date: 2026-12-18
+date: 2026-12-24
 description: "Apple trades at elevated valuation multiples despite robust profitability metrics"
 ticker: "AAPL"
 currency: "USD"
@@ -8,24 +8,24 @@ currency: "USD"
 
 # Apple trades at elevated valuation multiples despite robust profitability metrics
 
-Apple Inc. is valued at USD 4.91 trillion with a trailing price-to-earnings ratio of 36.59x and a forward P/E of 31.95x, reflecting investor expectations for continued growth in the technology sector. The company's enterprise-to-EBITDA multiple of 28.84x underscores the premium placed on its earnings power. Operationally, Apple demonstrates exceptional profitability across all margins: a gross margin of 48.79%, an operating margin of 33.01%, and a net profit margin of 27.6%. The return on equity stands at 142.26%, indicating highly efficient capital deployment and substantial shareholder value generation. These strong profitability metrics provide fundamental support for the elevated valuation, though investors are pricing in significant future earnings growth relative to current results.
+Apple Inc. is valued at USD 5.02 trillion with a trailing price-to-earnings ratio of 38.49x and a forward P/E of 32.69x, reflecting a premium valuation in the technology sector. The company's profitability profile remains exceptionally strong, with a gross margin of 48.79%, operating margin of 33.01%, and profit margin of 27.6%, underscoring the durability of its business model. Return on equity stands at 142.26%, demonstrating highly efficient capital deployment. The enterprise-to-EBITDA multiple of 29.51x is consistent with the elevated earnings multiples, suggesting the market is pricing in sustained earnings power and growth expectations.
 
 ## Snapshot
 
 - **Company:** Apple Inc.
 - **Ticker:** AAPL
 - **Sector:** Technology
-- **Price:** USD 337.76
-- **Market capitalization:** USD 4.91 trillion
-- **As of:** 2026-12-18
+- **Price:** USD 345.67
+- **Market capitalization:** USD 5.02 trillion
+- **As of:** 2026-12-24
 
 ## Valuation
 
 | Multiple | Value |
 | --- | --- |
-| Trailing P/E | 36.59x |
-| Forward P/E | 31.95x |
-| EV / EBITDA | 28.84x |
+| Trailing P/E | 38.49x |
+| Forward P/E | 32.69x |
+| EV / EBITDA | 29.51x |
 
 ## Profitability
 
