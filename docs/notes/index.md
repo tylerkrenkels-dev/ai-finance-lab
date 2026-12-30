@@ -4,6 +4,7 @@ The Macro Research Digest publishes here every weekday morning once Phase 1
 is live. Each note is dated and permanent.
 
 <!-- notes:start -->
+- [2026-12-30 — Year-End Stability in Rates and Equities; Gold Retreats Sharply While Oil Gains](2026-12-30.md)
 - [2026-12-28 — Year-End Markets Show Mixed Signals Amid Stale Data: Equities Gain While Energy Retreats](2026-12-28.md)
 - [2026-12-25 — US Rates Steady as Oil Surges; Australian Data Stale Amid Holiday Period](2026-12-25.md)
 - [2026-12-24 — Oil Rallies and Equities Gain as Rates Hold Steady; Australian Data Lags](2026-12-24.md)
