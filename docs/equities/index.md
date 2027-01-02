@@ -8,9 +8,9 @@ outage falls back to the last stored value and is marked in that page's Data
 Warnings section.
 
 <!-- equities:start -->
-- [Apple Inc. (AAPL)](aapl.md) — snapshot as of 2026-12-24
-- [BHP Group Limited (BHP.AX)](bhp-ax.md) — snapshot as of 2026-12-24
-- [Commonwealth Bank of Australia (CBA.AX)](cba-ax.md) — snapshot as of 2026-12-24
-- [JPMorgan Chase & Co. (JPM)](jpm.md) — snapshot as of 2026-12-24
-- [Microsoft Corporation (MSFT)](msft.md) — snapshot as of 2026-12-24
+- [Apple Inc. (AAPL)](aapl.md) — snapshot as of 2026-12-31
+- [BHP Group Limited (BHP.AX)](bhp-ax.md) — snapshot as of 2026-12-31
+- [Commonwealth Bank of Australia (CBA.AX)](cba-ax.md) — snapshot as of 2026-12-31
+- [JPMorgan Chase & Co. (JPM)](jpm.md) — snapshot as of 2026-12-31
+- [Microsoft Corporation (MSFT)](msft.md) — snapshot as of 2026-12-31
 <!-- equities:end -->
